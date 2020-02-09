@@ -10,5 +10,8 @@ LSB steganography works by encoding a secret message into the least-significant 
 6. If the alterations are successful, save the new image.
 
 
+***
 
 
+
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftechnical-foundation.blogspot.com%2F2017%2F11%2Fsteganography-hide-data-in-images-with.html&psig=AOvVaw2tgpcE56c20JjarwOHy9VD&ust=1581349157284000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODNg_DmxOcCFQAAAAAdAAAAABAJ)
